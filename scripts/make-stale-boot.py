@@ -42,6 +42,10 @@ def main() -> None:
 
     if image[:8] != b"ANDROID!":
         raise SystemExit("stock image does not have Android boot magic")
+    if len(kernel) < 64:
+        raise SystemExit(f"kernel image is empty or truncated ({len(kernel)} bytes)")
+    if kernel[0x38:0x3C] != b"ARMd":
+        raise SystemExit("kernel does not have the ARM64 Image magic at offset 0x38")
 
     header_version = struct.unpack_from("<I", image, 40)[0]
     header_size = struct.unpack_from("<I", image, 20)[0]

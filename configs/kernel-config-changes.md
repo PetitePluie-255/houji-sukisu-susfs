@@ -1,7 +1,8 @@
 # 与原厂内核配置的差异
 
 基准：从 OTA 的 `boot.img` 中提取的内嵌配置（IKCONFIG）。
-对比对象：最终可工作的 `out/.config`。
+对比对象：6.1.176 初次发布构建的 `out/.config`。本文件保留当时的配置差异；
+6.1.176 后续临时启动、固化和重启验证记录见 `docs/03-build.md`，不代表 Nova 的配置。
 
 比对方式（语义比对，忽略“符号在某棵树里不存在”造成的噪声）：
 
@@ -14,13 +15,14 @@ python3 scripts/cfgdiff.py stock-kernel.config out/.config
 ## 汇总
 
 ```
-common symbols = 6001    differing = 8
-only in stock  = 1
-only in ours   = 15
+common symbols = 5999    differing = 8
+only in stock  = 3
+only in ours   = 23
 ```
 
-也就是说，**真正需要改的只有一项**：`CONFIG_MODULE_SIG_PROTECT`。
-其余全部是编译器版本字符串、内核版本字符串，以及新增的 KernelSU/SUSFS 选项。
+主动兼容改动仍然只有一项：**关闭 `CONFIG_MODULE_SIG_PROTECT`**。
+其余差异来自编译器、确定性的 release 字符串、SukiSU/SUSFS，以及 6.1.138
+到 6.1.176 期间新增或删除的 Kconfig 项。
 
 ---
 
@@ -35,7 +37,7 @@ CONFIG_AS_VERSION          stock = 170002   ours = 180103
 CONFIG_LLD_VERSION         stock = 170002   ours = 180103
 CONFIG_PAHOLE_VERSION      stock = 123      ours = 125
 
-CONFIG_LOCALVERSION        stock = ""       ours = "-android14-11-g0c3d559bcd85-ab14529422"
+CONFIG_LOCALVERSION        stock = ""       ours = "-android14-11-houji-sukisu"
 CONFIG_LOCALVERSION_AUTO   stock = y        ours = n
 
 CONFIG_MODULE_SIG_PROTECT  stock = y        ours = n      ← ★ 成败关键
@@ -45,28 +47,36 @@ CONFIG_MODULE_SIG_PROTECT  stock = y        ours = n      ← ★ 成败关键
 
 - 四个编译器版本项是必然差异，与启动无关（本项目验证过 clang 17/18/20，
   在 `MODULE_SIG_PROTECT` 修复后都能正常工作）。
-- `LOCALVERSION` 是刻意固定的：为了和原厂模块的 vermagic 完全一致。
-  原厂是 `LOCALVERSION=""` + `LOCALVERSION_AUTO=y`，靠 git 描述得到
-  `...-g0c3d559bcd85`，再由 Android 构建系统追加 `-ab14529422`。
-  我们直接写死整串。
+- `LOCALVERSION` 使用确定性的发布后缀。模块带 `__versions` 时，vermagic
+  校验会忽略 release 字段；真正的兼容门槛是构建特性与符号 CRC。
 
 ---
 
-## 二、仅存在于原厂配置（1 项）
+## 二、仅存在于原厂配置（3 项）
 
 ```
+CONFIG_BT_HS=n
+CONFIG_MEMFD_ASHMEM_SHIM=y
 CONFIG_MODULE_SCMVERSION=y
 ```
 
-它 `depends on LOCALVERSION_AUTO`，被上面那条改动连带关掉。
+其中 `CONFIG_MODULE_SCMVERSION` 依赖 `LOCALVERSION_AUTO`，被上面那条改动连带关掉。
 它只影响模块的 `scmversion` 信息字段（`modinfo` / `/sys/modules/*/scmversion`），
 **与启动和 ABI 无关**。
 
+另外两项在 6.1.176 的 Kconfig 中已不存在。
+
 ---
 
-## 三、仅存在于我们配置（15 项）
+## 三、仅存在于我们配置（23 项）
 
 ```
+CONFIG_ARCH_WANTS_DYNAMIC_TASK_STRUCT=y
+CONFIG_ARM64_ERRATUM_4118414=y
+CONFIG_ARM_SDE_INTERFACE=n
+CONFIG_CMDLINE_LOG_WRAP_IDEAL_LEN=974
+CONFIG_GKI_DYNAMIC_TASK_STRUCT_SIZE=y
+CONFIG_GKI_TASK_STRUCT_VENDOR_SIZE_MAX=512
 CONFIG_KSU=y
 CONFIG_KSU_DEBUG=n
 CONFIG_KSU_FEATURE_ADBROOT=y
@@ -81,11 +91,16 @@ CONFIG_KSU_SUSFS_ENABLE_LOG=y
 CONFIG_KSU_SUSFS_HIDE_KSU_SUSFS_SYMBOLS=y
 CONFIG_KSU_SUSFS_SPOOF_CMDLINE_OR_BOOTCONFIG=y
 CONFIG_KSU_SUSFS_OPEN_REDIRECT=y
+CONFIG_PAGE_BLOCK_ORDER=11
 CONFIG_PAHOLE_HAS_LANG_EXCLUDE=y
+CONFIG_QCOM_LMH=n
 ```
 
-这些符号在原厂 GKI 内核的 Kconfig 里根本不存在，所以是“仅存在于 B”。
-其中 KernelSU/SUSFS 相关项由 `builtin` 分支驱动与内核侧 SUSFS 补丁引入。
+KernelSU/SUSFS 项由 `builtin` 分支驱动与内核侧 SUSFS 补丁引入；其余项来自
+6.1.176 ACK 的 Kconfig 演进，并不是额外的设备定制。
+
+注意：`CONFIG_KPM=y` 只启用 SukiSU 的 KPM 桥接层。发布 Image 还必须经过
+`scripts/patch-kpm.sh` 注入 KernelPatch/KPImg；否则运行时入口仍是 stub。
 
 > `CONFIG_KSU_SUSFS_AUTO_ADD_SUS_KSU_DEFAULT_MOUNT`、
 > `CONFIG_KSU_SUSFS_AUTO_ADD_SUS_BIND_MOUNT`、

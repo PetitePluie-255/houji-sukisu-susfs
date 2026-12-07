@@ -1,5 +1,6 @@
 # 构建产物
 out/
+build/
 *.o
 *.ko
 Module.symvers
@@ -11,3 +12,8 @@ Module.symvers
 .venv/
 __pycache__/
 *.pyc
+.cache/
+SukiSU-Ultra/
+susfs4ksu/
+SukiSU_KernelPatch_patch/
+.DS_Store
