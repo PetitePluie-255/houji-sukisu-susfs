@@ -1,0 +1,17 @@
+Nova 独立版本合并说明
+
+位置：/Users/wpy/projects/houji-sukisu-susfs/variants/nova-20261116
+原目录：/Users/wpy/Documents/Codex/houji-sukisu-nova-20261116（兼容链接）
+
+根目录仍是 Ultra 基线，本目录保存 Nova 独立源码、脚本、依赖锁和实测记录。
+scripts/build-kernel.sh 与 configs/dependencies.env 存在版本差异，各自保留。
+OS4 r10 的固化验收见 os4-latest-20261201/persistent-20261201/validation.md。
+README.md/MIGRATION.md 的早期段落为历史记录，不能替代后续精确版本验证。
+
+经 SHA-256 核对的 24 个公共文件与 2 个镜像采用 APFS 写时复制复用存储；
+保留独立 inode，后续修改不会连带改动另一版本，原回退文件路径仍有效。
+仅删除已逐文件核对 SHA-256、确认完整解压的 JADX ZIP，保留解压工具。
+retired-138 与 retired-xiaomi 未找到相同副本，原样保留。
+本次没有构建内核、启动虚拟机、连接或刷写手机。
+
+详细审计见 MERGE-20261207.json。

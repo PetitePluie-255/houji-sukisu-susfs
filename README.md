@@ -1,5 +1,19 @@
-# Xiaomi 14 (houji) · HyperOS 3 · SukiSU Ultra + KPM + SUSFS 内核
+# Xiaomi 14 (houji) · SukiSU Nova + KPM + SUSFS 内核
 
+## Nova 主线与版本入口（2026-12-07）
+
+后续内核工作以 `codex/nova` 为主线；Ultra 的独立维护分支为 `codex/ultra`。
+Nova 构建入口和依赖锁位于 `variants/nova-20261116/`；根目录原有 `scripts/` 与
+`configs/` 继续保留为 Ultra 历史基线，不用于替代 Nova 的版本配方。
+
+- [Nova 构建版本索引：OS3、OS4 r29、OS4 r10](variants/nova-20261116/BUILD-INDEX.md)
+- [Nova 独立版本合并说明](variants/nova-20261116/MERGE-20261207.txt)
+- [OS4 r10 固化验证](variants/nova-20261116/os4-latest-20261201/persistent-20261201/validation.md)
+- [原 Nova 迁移与实测记录](variants/nova-20261116/MIGRATION.md)
+
+Nova 的源码、依赖锁、构建脚本、OS3/OS4 实测与回退资料位于 `variants/nova-20261116/`，与根目录 Ultra 基线分别保留。共同文件采用写时复制共享存储，两个版本以后仍可独立修改。下文继续保留原 Ultra 基线说明，不代表当前 Nova 或设备状态。
+
+## Ultra 历史基线说明
 从 **stock OTA 提取内核基线**，自行编译并**持久刷入**一个可用的
 `SukiSU Ultra + KPM + SUSFS` 内核的完整记录。
 

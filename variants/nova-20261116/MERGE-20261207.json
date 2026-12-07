@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-07",
+  "old_path": "/Users/wpy/Documents/Codex/houji-sukisu-nova-20261116",
+  "new_path": "/Users/wpy/projects/houji-sukisu-susfs/variants/nova-20261116",
+  "existing_project": "/Users/wpy/projects/houji-sukisu-susfs",
+  "source_regular_files": 4519,
+  "source_logical_bytes": 5730883118,
+  "cow_shared_file_count": 26,
+  "cow_shared_content_bytes": 201618675,
+  "cow_files": [
+    {
+      "relative_path": "LICENSE",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/LICENSE",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "configs/abi_symbollist.raw",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/configs/abi_symbollist.raw",
+      "bytes": 196887,
+      "sha256": "571355d6fc783a0995cf3ab2cb1ef11b59c6ec42511a8755c96d45db3d4ab62b",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "configs/kernel-config-changes.md",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/configs/kernel-config-changes.md",
+      "bytes": 4090,
+      "sha256": "9b4543ff582e29218ecc72c5d21b03bef6495866ae5b09bfa0f2dc09614eef71",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "configs/manager.json",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/configs/manager.json",
+      "bytes": 1222,
+      "sha256": "6edd30b27bb0c49e808147d0bd6dbe59b1c5123e72903f155774b498dc53687f",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "docs/01-root-cause.md",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/docs/01-root-cause.md",
+      "bytes": 9583,
+      "sha256": "912ec90f4b857a3a4f7f599242ca059f25ee4264e009cbbefabb5e9a64184caf",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "docs/02-pitfalls.md",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/docs/02-pitfalls.md",
+      "bytes": 7983,
+      "sha256": "71fbf2ce9ac56dbf93753cc22266acdfbdb289af1c23176d16978633d192e1fe",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "docs/03-build.md",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/docs/03-build.md",
+      "bytes": 14533,
+      "sha256": "05b991e3d8c48a44b72d49ed87434fdf4bf1fd28966acb8799832b77c7fbb9c3",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "docs/04-flash.md",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/docs/04-flash.md",
+      "bytes": 5409,
+      "sha256": "fb9cc481d4215de91d0bbad7bf859fa6c3f877d190299840a409af725854a2dc",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "docs/05-deepseek-crash.md",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/docs/05-deepseek-crash.md",
+      "bytes": 3895,
+      "sha256": "5587a9beddb3bbf2ace11f93d393a1c6f0764a644bf3e85a5807453c4ab7fa10",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "patches/0001-config-disable-module-sig-protect.md",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/patches/0001-config-disable-module-sig-protect.md",
+      "bytes": 2367,
+      "sha256": "cfce11926485ae322d1d91144c5a70bf20c02ca4a1708ebc3eea28544d528f84",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "patches/0002-sukisu-susfs-post-execveat-stub.sh",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/patches/0002-sukisu-susfs-post-execveat-stub.sh",
+      "bytes": 1550,
+      "sha256": "d234273da7339ba15910f19ad0d5330ec20aec1a0a0b8fbb248e97d96bf5a4e6",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "patches/0003-susfs-6.1.176-namespace.patch",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/patches/0003-susfs-6.1.176-namespace.patch",
+      "bytes": 640,
+      "sha256": "b0907e386544d9f7d2a5fa9954a625e7da12f12603d3fe45d6f8398847441df7",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "patches/0004-drm-revert-valid-clones-check.patch",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/patches/0004-drm-revert-valid-clones-check.patch",
+      "bytes": 1356,
+      "sha256": "740d8ee246293395d91d6a87019c59737be937568828fdcc961b313b1385f27a",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "patches/0005-mountify-preserve-miext-submounts.patch",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/patches/0005-mountify-preserve-miext-submounts.patch",
+      "bytes": 1159,
+      "sha256": "8910e20cc90e0473c7226fb6f20217e81f5136094f8d2fa1a9f105eafce45717",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/cfgdiff.py",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/cfgdiff.py",
+      "bytes": 1253,
+      "sha256": "f5124299137ca40261017aa79267305d040c7ef917727ff89fffc22927c51efd",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/compare-module-abi.py",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/compare-module-abi.py",
+      "bytes": 4413,
+      "sha256": "51938d208d35c4f8e89513029dfda6dc753debe1d11c62caea7934691d94700a",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/extract-ikconfig.py",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/extract-ikconfig.py",
+      "bytes": 1113,
+      "sha256": "e030af254dcaafb3bcfdf7545358b896761068becdd12002542cc9a0be002c83",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/extract-vendor-modules.py",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/extract-vendor-modules.py",
+      "bytes": 3563,
+      "sha256": "c829e66a7aa6885b27c83d5d5ff6a2b6e4830528b7c0c647f6ddf116fbabd3ce",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/flash-boot.sh",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/flash-boot.sh",
+      "bytes": 1467,
+      "sha256": "74ec203e9c5f1c13760f70a321d4b878907eb5b0523a7ed4483222d692dfd362",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/make-stale-boot.py",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/make-stale-boot.py",
+      "bytes": 2862,
+      "sha256": "05868df2687ee668c6323fde1f99a104bf1b4f5bf8a2710f365ab9fdebeedd03",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/patch-kpm.sh",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/patch-kpm.sh",
+      "bytes": 2771,
+      "sha256": "ab5483f48fdf2d5f015fa4c7ab0971e3a9882b354a46db525004dba3b5d3c6f8",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/probe-ksu-extensions.c",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/probe-ksu-extensions.c",
+      "bytes": 2525,
+      "sha256": "014880d586c4200f37331b1bc15b91b004736831ca6560871aa144b8ff61b070",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/repack-boot-v4.py",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/repack-boot-v4.py",
+      "bytes": 2133,
+      "sha256": "67dc6ee1d05ce91c48bc790f13a223e8011839c071837753c6c8f0346cd45bf3",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "scripts/rollback.sh",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/scripts/rollback.sh",
+      "bytes": 1217,
+      "sha256": "528056096acf30c228b3143fce83d4800edba10973407d04bd2bbfef0ae7d32b",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "build/persistent-20261116/boot_b-before-nova.img",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/build/20261022-r4/houji-307-6.1.176-r4-sukisu41044-kpm0.13.9-test-boot.img",
+      "bytes": 100663296,
+      "sha256": "074de2f0486c06d0701e9d741690c8a08ac3e4b09c98e1d85b5cecc9f842673f",
+      "method": "APFS copy-on-write clone; independent inode"
+    },
+    {
+      "relative_path": "os4-latest-20261201/persistent-20261201/boot_a-stock-backup.img",
+      "canonical": "/Users/wpy/projects/houji-sukisu-susfs/build/ota-compare-20261201/houji/boot.img",
+      "bytes": 100663296,
+      "sha256": "ccb0c025600fe43b96bc34b7687ec35403aab01102c2bd55edc284882321f5bd",
+      "method": "APFS copy-on-write clone; independent inode"
+    }
+  ],
+  "cow_note": "Independent files share APFS storage; unique physical bytes freed were not measured.",
+  "deleted_redundant_files": [
+    {
+      "path": ".cache/jadx-1.5.3.zip",
+      "bytes": 116608944,
+      "sha256": "8280f3799c0273fe797a2bcd90258c943e451fd195f13d05400de5e6451d15ec",
+      "proof": [
+        {
+          "archive_entry": "README.md",
+          "sha256": "f02ded0f50ffdaa1887a30631a81961b110ac097b329c3449c2524cad6e823fb"
+        },
+        {
+          "archive_entry": "LICENSE",
+          "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+        },
+        {
+          "archive_entry": "bin/jadx-gui",
+          "sha256": "e1d684b8c64c7842330a4e6081ccf0dadf89a807aa91ec8ffba950e21485652e"
+        },
+        {
+          "archive_entry": "bin/jadx-gui.bat",
+          "sha256": "db1de85e8f850ca030f4eff8ad4bfdd18495f8748788c0ac6b769c9f5f814616"
+        },
+        {
+          "archive_entry": "bin/jadx",
+          "sha256": "5cbb49105a6f47cd7a07bc3759b94f2d4c5d4b49feafe23df414d3c3f01617dd"
+        },
+        {
+          "archive_entry": "bin/jadx.bat",
+          "sha256": "e4426b1617ee4a45b8d4817e2841b1d581054738eab64d457c614c85e118990b"
+        },
+        {
+          "archive_entry": "lib/jadx-1.5.3-all.jar",
+          "sha256": "05b8f908d6f5cdde2e5fae25e87c2d74095ca2e0fc1ef6aa8aa9b9619ecc3cb3"
+        }
+      ]
+    }
+  ],
+  "version_conflicts_preserved": [
+    "scripts/build-kernel.sh",
+    "configs/dependencies.env",
+    "README.md",
+    "MIGRATION.md"
+  ],
+  "preserved_unique_archives": [
+    "retired-138",
+    "retired-xiaomi"
+  ],
+  "legacy_path": "symlink to new version directory",
+  "ubuntu_share": {
+    "name": "houji-nova-20261116",
+    "host_path": "/Users/wpy/projects/houji-sukisu-susfs/variants/nova-20261116",
+    "guest_mount": "/media/psf/houji-nova-20261116",
+    "vm_state": "stopped",
+    "verified": true
+  },
+  "git_index": "Exact pre-merge SHA-256 preserved; no stage or commit",
+  "verification": "All original files retained except verified redundant ZIP; cloned files SHA-256 matched; other original inode/size unchanged.",
+  "notified_threads": [
+    "01a23153-087d-78f3-8aa5-cc802fab6f3b",
+    "01a0f153-8ab8-7440-90b5-bf434309dfb7"
+  ]
+}

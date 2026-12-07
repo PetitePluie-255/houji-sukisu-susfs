@@ -1,0 +1,40 @@
+# 构建产物
+out/
+build/
+*.o
+*.ko
+Module.symvers
+
+# 原厂镜像 / 打包结果（体积大，且请勿随项目分发）
+*.img
+
+# 临时目录
+.venv/
+__pycache__/
+*.pyc
+.cache/
+SukiSU-Ultra/
+susfs4ksu/
+SukiSU_KernelPatch_patch/
+source/
+retired-*/
+
+# Preserve local firmware/checkouts/logs; version only recipes and audit summaries.
+/os4-*/sources/
+/os4-*/reference/
+/os4-*/ota/
+/os4-*/input/*.tar
+/os4-*/results/*
+!/os4-*/results/BUILD.md
+!/os4-*/results/SHA256SUMS
+!/os4-*/results/dependencies.env
+!/os4-*/results/abi_symbollist.raw
+!/os4-*/results/abi-*.json
+!/os4-*/results/kernel.config
+!/os4-*/results/kernel.release
+!/os4-*/results/kpm-info.txt
+/os4-*/temporary-boot-*/*
+!/os4-*/temporary-boot-*/validation.md
+/os4-*/persistent-*/*
+!/os4-*/persistent-*/validation.md
+!/os4-*/persistent-*/cleanup.md

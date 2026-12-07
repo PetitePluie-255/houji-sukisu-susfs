@@ -1,0 +1,22 @@
+{
+  "repository": "SukiSU-Ultra/SukiSU-Ultra",
+  "source_commit": "64a896c6ebe19e7da0c9f8cb1be55eba4587718b",
+  "official_ci_run_id": 39801126675,
+  "official_ci_url": "https://github.com/SukiSU-Ultra/SukiSU-Ultra/actions/runs/39801126675",
+  "channel": "official main CI; not a stable release tag",
+  "manager_version_code": 41047,
+  "manager_uapi": 6,
+  "manager_artifact_id": 12436248223,
+  "manager_artifact_zip_sha256": "34a7950810c4cecbc77f766db0204c0d9974e540f1c44ddf5cd97e87a66d253a",
+  "apk_name": "SukiSU_v4.2.1_41047-release.apk",
+  "apk_sha256": "9c0e4879c24a0631aaee20a4c5a775a1579f4e1e69b861260743f0ada19537d4",
+  "apk_signer_sha256": "947ae944f3de4ed4c21a7e4f7953ecf351bfa2b36239da37a34111ad29993eef",
+  "ksud_artifact_id": 12434949434,
+  "ksud_artifact_zip_sha256": "0e7b366fe17e115422fba81d76864f73d203f12ebdb9f61c3849fa1adb44a882",
+  "ksud_sha256": "e65cfc5773de0d6dabb6fec7c6d88f757e6c82245d37d1afd1e20b07cbc4f913",
+  "ksud_version": "4.2.1-55-g64a896c6",
+  "ksud_uapi": 6,
+  "tested_kernel_driver_version": 41044,
+  "tested_kernel_uapi": 6,
+  "validation": "Signature-preserving adb install -r; automatic userspace update; reboot verified. Normal ksud kpm version/num/list and susfs status succeed."
+}

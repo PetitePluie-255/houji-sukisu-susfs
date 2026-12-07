@@ -1,0 +1,12 @@
+{
+  "repository": "SukiSU-Nova/SukiSU-Nova",
+  "release": "v3.0.0",
+  "source_commit": "c60f21b9e00e35e898f8d21e0612465b76b9beec",
+  "package": "com.sukisu.nova",
+  "version_code": 30000,
+  "apk_name": "SukiSU_Nova_v3.0.0_30000-release.apk",
+  "apk_sha256": "1f2b7a62d80a9dd0fca2eb5534611cb053d836b8479647b6f71d8d3ad5cc0049",
+  "signer_sha256": "947ae944f3de4ed4c21a7e4f7953ecf351bfa2b36239da37a34111ad29993eef",
+  "provenance": "Downloaded official release; GitHub asset digest and APK signature verified. Not locally rebuilt or installed.",
+  "migration_status": "Package differs from Ultra; authorization/profile migration and runtime UAPI compatibility not yet tested."
+}

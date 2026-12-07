@@ -1,0 +1,16 @@
+{
+  "module_count": 785,
+  "new_kernel_export_count": 8815,
+  "stock_module_export_count": 3852,
+  "matched_symbol_count": 3702,
+  "matched_reference_count": 39084,
+  "mismatched_symbol_count": 0,
+  "unresolved_symbol_count": 0,
+  "vendor_resolved_symbol_count": 1651,
+  "module_layout_crcs": {
+    "0xea759d7f": 785
+  },
+  "new_module_layout_crc": "0xea759d7f",
+  "mismatches": {},
+  "unresolved": {}
+}
